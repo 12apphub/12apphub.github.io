@@ -5,15 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>12 App Hub</title>
 <meta name="description" content="12 App Hub – семейство от апликации 12. / A family of 12 apps.">
-<link rel="icon" href="favicon-32.png" type="image/png">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon-180x180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#46ACF5">
+<meta property="og:title" content="12 App Hub">
+<meta property="og:description" content="Семейство от апликации, всички започват с 12.">
+<meta property="og:image" content="https://12apphub.com/og-image.png">
+<meta property="og:url" content="https://12apphub.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f4f7fa,#0c141b);--card:light-dark(#fff,#142029);--ink:light-dark(#0f1c26,#e6eef4);--mut:light-dark(#5a6b78,#8fa3b1);--line:light-dark(#dbe3ea,#22323e);--ice:light-dark(#1b5fa8,#6fb2ff)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
 header{padding:48px 20px 24px;text-align:center}
-h1{font:700 clamp(44px,9vw,72px)/1 "Barlow Condensed",system-ui,sans-serif;margin:0;letter-spacing:.01em}
-h1 span{color:var(--ice)}
+h1{margin:0;line-height:0}
+h1 img{height:clamp(72px,14vw,110px);width:auto;max-width:100%}
 header p{color:var(--mut);margin:10px 0 0}
 #lang{position:absolute;top:14px;right:14px;min-height:40px;min-width:52px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:700;cursor:pointer}
 main{flex:1;width:100%;max-width:880px;margin:0 auto;padding:12px 20px 40px;display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
@@ -29,7 +39,7 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:20px}
 <body>
 <button id="lang" aria-label="Switch to English">EN</button>
 <header>
-  <h1><span>12</span> App Hub</h1>
+  <h1><picture><source srcset="brand/12apphub-logo-horizontalno_color-dark.svg" media="(prefers-color-scheme: dark)"><img src="brand/12apphub-logo-horizontalno_color.svg" alt="12 App Hub" width="420" height="140"></picture></h1>
   <p data-bg="Семейство от апликации, всички започват с 12." data-en="A family of apps that all start with 12.">Семейство от апликации, всички започват с 12.</p>
 </header>
 <main>
